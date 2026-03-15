@@ -24,7 +24,7 @@
 
 ## Overview
 
-Brain tumor segmentation from MRI scans is a critical step in quantifying tumor volume and planning targeted treatment. Manual segmentation by radiologists is time-consuming and subject to inter-observer variability. This project, developed as part of the **MTI865** course at **UTC**, addresses this challenge by training **Convolutional Neural Networks (CNNs)** to automatically delineate tumor regions from healthy brain tissue.
+Brain tumor segmentation from MRI scans is a critical step in quantifying tumor volume and planning targeted treatment. Manual segmentation by radiologists is time-consuming and subject to inter-observer variability. This project, developed as part of the **MTI865** course at **ETS**, addresses this challenge by training **Convolutional Neural Networks (CNNs)** to automatically delineate tumor regions from healthy brain tissue.
 
 The system targets three distinct tumor sub-regions:
 - **Edema** — peritumoral swelling
@@ -112,16 +112,13 @@ Key outcomes:
 
 ## Project Structure
 ```
-MTI865---Segmentation-d-imagerie-medicale-pour-detecter-les-tumeurs/
+MTI865--RMI-Segmentation-for-Brain-Tumor-Detection/
 │
 ├── notebooks/                  # Training & evaluation Jupyter notebooks
 ├── models/                     # U-Net architecture definition
 ├── preprocessing/              # MRI preprocessing scripts
 ├── utils/                      # Visualization & metric utilities
 └── README.md
-```
-
-> *Note: Dataset not included in this repository due to size and privacy constraints. The project is compatible with the [BraTS (Brain Tumor Segmentation)](https://www.med.upenn.edu/cbica/brats/) benchmark dataset.*
 
 ---
 
@@ -131,6 +128,6 @@ MTI865---Segmentation-d-imagerie-medicale-pour-detecter-les-tumeurs/
 |---|---|
 | Tareq Derdaki | UTC — Université de Technologie de Compiègne |
 
-**Course:** MTI865 — Medical Imaging  
+**Course:** MTI865 — Deep Learning for Computer Vision 
 **Domain:** Medical Imaging / Deep Learning  
-**Institution:** [Université de Technologie de Compiègne (UTC)](https://www.utc.fr)
+**Institution:** [Ecole de Technologie Supérieure (ETS)]([https://www.utc.fr](https://www.etsmtl.ca/))
